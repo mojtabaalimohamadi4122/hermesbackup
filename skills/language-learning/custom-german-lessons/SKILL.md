@@ -16,7 +16,8 @@ User asks for a German word, phrase, or grammar explanation (e.g., "besonderes",
 
 ## Procedure
 1. **Identify the target item** (word, verb, noun, adjective, idiom).
-2. **Prepare the lesson data**:
+2. **Assess request depth**: If the user sends just ONE word with no qualifiers (e.g. "Laufen", "Geklungen"), give a CONCISE response: word + IPA + Persian meaning → declension/conjugation table → 3-4 examples (Alltag + Pflege). Skip the full 6-part format unless the user explicitly asks for a full lesson or asks "درسته؟" on a sentence.
+3. **Prepare the lesson data**:
    - German headword + phonetic transcription (IPA).
    - Persian meaning (single line).
    - Full conjugation / declension tables (Präsens, Präteritum, Perfekt for verbs; Positiv/Komparativ/Superlativ for adjectives; article + plural for nouns).
@@ -75,10 +76,12 @@ When user submits a German sentence and asks "درسته؟":
 4. 2-3 corrected example sentences with Persian translation
 
 ## Pitfalls & Rules
-- **Audio gate** – Generating audio for every word was the old rule; the user explicitly disabled it ("ویس نده تا موقعی که ازت نخواستم"). Violating this causes frustration.
-- **Example domain** – Provide both everyday/everyday-life examples (🌿 Alltag) and nursing examples (🩺 Pflegealltag). Do not limit exclusively to nursing.
+- **Audio gate** – Generating audio for every word was the old rule; the user explicitly disabled it ("ویس نده تا موقعی که ازت نخواستم", "فعلا فایل صوتی نده یادت باشه"). Never auto-generate gTTS or include MEDIA: tags unless the user explicitly requests pronunciation/audio in that turn. Violating this wastes tokens and causes frustration.
+- **Example domain** – Provide BOTH everyday examples (🌿 Alltag) AND nursing examples (🩺 Pflegealltag) for every word. The user corrected this explicitly ("جملات روزمره و عادی هم مثال بیار از این بعد همش مثال پرستاری نباشه"). Do NOT limit exclusively to nursing.
+- **Persian translations only** – All translations, meanings, and explanations in Farsi. User: "ترجمه ها رو به فارسی بهم بگو" / "از این به بعد ترجمه اش رو فقط فارسی بده".
+- **Simple lists** – When user asks for a list ("لیست کن"), give a clean compact table, not long prose.
 - **Table completeness** – Verbs need Präsens, Präteritum, Perfekt with haben/sein and separable prefix note. Adjectives need all three degrees. Nouns need article + plural + phonetic.
-- **Persian-only output** – The user only reads Persian translations; any English or German prose outside the required definition is noise.
+- **No filler** – no greetings, no restating the request.
 - **Single response** – All tables, examples, and optional audio must be in the same message.
 
 ## References

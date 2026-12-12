@@ -260,14 +260,14 @@
     "created_by": "agent",
     "last_patched_at": "2026-12-08T18:44:47.157424+00:00",
     "last_reused_patch_generation": 9,
-    "last_used_at": "2026-12-08T18:48:54.168239+00:00",
-    "last_viewed_at": "2026-12-08T18:48:54.149352+00:00",
+    "last_used_at": "2026-12-12T11:19:45.482833+00:00",
+    "last_viewed_at": "2026-12-12T11:19:45.472868+00:00",
     "patch_count": 9,
     "patch_generation": 9,
     "pinned": false,
     "state": "active",
-    "use_count": 8,
-    "view_count": 8
+    "use_count": 9,
+    "view_count": 9
   },
   "design-md": {
     "archived_at": null,
@@ -365,14 +365,14 @@
     "created_by": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-12-11T14:30:34.537059+00:00",
-    "last_viewed_at": "2026-12-11T14:30:34.525734+00:00",
+    "last_used_at": "2026-12-12T11:19:45.502201+00:00",
+    "last_viewed_at": "2026-12-12T11:19:45.492302+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 19,
-    "view_count": 19
+    "use_count": 20,
+    "view_count": 20
   },
   "gif-search": {
     "archived_at": null,
@@ -390,7 +390,7 @@
     "view_count": 0
   },
   "github": {
-    "archived_at": null,
+    "archived_at": "2026-12-12T01:41:01.176443+00:00",
     "created_at": "2026-09-11T19:28:38.291273+00:00",
     "created_by": null,
     "last_patched_at": null,
@@ -400,7 +400,7 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 1,
     "view_count": 1
   },
@@ -435,7 +435,7 @@
     "view_count": 0
   },
   "hermes-agent": {
-    "archived_at": null,
+    "archived_at": "2026-12-12T01:41:01.866521+00:00",
     "created_at": "2026-09-11T19:28:38.296225+00:00",
     "created_by": null,
     "last_patched_at": null,
@@ -445,7 +445,7 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 2,
     "view_count": 2
   },

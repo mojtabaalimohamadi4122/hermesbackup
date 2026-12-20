@@ -22,17 +22,17 @@
       "schedule_display": "every 720m",
       "repeat": {
         "times": null,
-        "completed": 276
+        "completed": 277
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-26T11:26:02.863912+00:00",
-      "next_run_at": "2026-12-20T23:50:20.412833+00:00",
-      "last_run_at": "2026-12-19T23:49:26.478517+00:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-12-21T11:52:22.768399+00:00",
+      "last_run_at": "2026-12-20T11:52:16.225516+00:00",
+      "last_status": "error",
+      "last_error": "Interrupted by shutdown before terminal completion.",
       "last_delivery_error": null,
       "deliver": "origin",
       "origin": {
@@ -45,16 +45,16 @@
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": {
-        "at": "2026-12-20T11:50:24.214466+00:00",
-        "by": "me:466797:a656125ef35c48bfa2a0b848f4f9915f"
+        "at": "2026-12-20T23:52:25.538932+00:00",
+        "by": "me:466797:01946ca771414f9e9bd0bba28b165dfc"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-20T11:49:26.478517+00:00",
-        "dispatched_at": "2026-12-20T11:50:20.202362+00:00",
-        "lateness_seconds": 53.7,
+        "scheduled_at": "2026-12-20T23:52:16.225516+00:00",
+        "dispatched_at": "2026-12-20T23:52:22.710912+00:00",
+        "lateness_seconds": 6.5,
         "kind": "on_time"
       },
-      "failure_streak": 0
+      "failure_streak": 1
     },
     {
       "id": "ea793b5096de",
@@ -103,5 +103,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-20T11:50:24.215667+00:00"
+  "updated_at": "2026-12-20T23:52:25.540069+00:00"
 }
